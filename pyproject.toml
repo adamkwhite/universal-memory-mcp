@@ -80,7 +80,7 @@ dev = [
 # publish credentials.
 publish = [
     "twine==7.0.0",
-    "tomli==2.4.1",
+    "tomli==2.5.0",
 ]
 lint = [
     "ruff==0.17.6",
